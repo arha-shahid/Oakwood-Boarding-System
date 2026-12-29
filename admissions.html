@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form - Oakwood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Oakwood Boarding Institute</h1>
+        <h2>Student Admission Form</h2>
+        <p>Apply for Admission</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Hostel Life</a>
+        <a href="admissions.html">Admissions</a>
+    </nav>
+
+    <main>
+
+        <!-- Admission Form -->
+        <form>
+
+            <label>Student Name:</label>
+            <input type="text" name="student_name" required>
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" name="age" min="8" max="18" required>
+            <br><br>
+
+            <label>Class Applying:</label>
+            <select name="class" required>
+                <option value="">Select Class</option>
+                <option>5th</option>
+                <option>6th</option>
+                <option>7th</option>
+                <option>8th</option>
+                <option>9th</option>
+                <option>10th</option>
+            </select>
+            <br><br>
+
+            <label>Previous School:</label>
+            <input type="text" name="previous_school" required>
+            <br><br>
+
+            <label>Hostel Preference:</label><br>
+            <input type="radio" name="hostel" value="Hostel A" required> Hostel A
+            <input type="radio" name="hostel" value="Hostel B"> Hostel B
+            <br><br>
+
+            <label>Parent Name:</label>
+            <input type="text" name="parent_name" required>
+            <br><br>
+
+            <label>Parent Phone:</label>
+            <input type="tel" name="phone"
+            pattern="[0-9]{11}" placeholder="03XXXXXXXXX" required>
+            <br><br>
+
+            <label>Medical History:</label><br>
+            <textarea name="medical_history" rows="4" cols="30"></textarea>
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+            <br><br>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+        <!-- Video Section -->
+        <section>
+            <h2>A Day in Boarding School</h2>
+
+            <video width="400" controls>
+                <source src="boarding-life.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <!-- Google Map Section -->
+        <section>
+            <h2>Our Location - Murree</h2>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Murree%20Pakistan&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="400"
+                height="300">
+            </iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Oakwood Boarding Institute</p>
+    </footer>
+
+</body>
+</html>
+
+
